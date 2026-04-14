@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Rajdhani', Inter, system-ui, -apple-system, sans-serif;
+  --font-mono: 'Share Tech Mono', 'Roboto Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-cyan-400 font-mono tracking-tight overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .bg-grid-cyber {
+    background-size: 30px 30px;
+    background-image: 
+      linear-gradient(to right, rgba(0, 243, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 243, 255, 0.05) 1px, transparent 1px);
+  }
+  
+  .neon-border {
+    @apply border border-cyan-400/50 shadow-[0_0_15px_rgba(0,243,255,0.2),inset_0_0_15px_rgba(0,243,255,0.05)];
+  }
+
+  .neon-text {
+    @apply text-cyan-400 drop-shadow-[0_0_8px_rgba(0,243,255,0.6)];
+  }
+  
+  .neon-text-alert {
+    @apply text-red-500 drop-shadow-[0_0_8px_rgba(239,68,68,0.6)];
+  }
+  
+  .neon-text-muted {
+    @apply text-cyan-600/70 drop-shadow-[0_0_4px_rgba(8,145,178,0.3)];
+  }
+
+  .cyber-panel {
+    clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+  }
+  
+  .cyber-panel-reverse {
+    clip-path: polygon(0 0, calc(100% - 15px) 0, 100% 15px, 100% 100%, 15px 100%, 0 calc(100% - 15px));
+  }
+
+  .scanline {
+    background: linear-gradient(to bottom, rgba(0, 243, 255, 0) 50%, rgba(0, 243, 255, 0.03) 50%);
+    background-size: 100% 4px;
+    pointer-events: none;
+  }
+}
+

@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+redis
+sentence-transformers
+numpy
+openai
+python-dotenv
+pinecone

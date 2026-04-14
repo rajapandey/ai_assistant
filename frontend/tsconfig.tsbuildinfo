@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/client.ts","./src/components/ResultPanel.tsx","./src/pages/ChatPage.tsx","./src/pages/IngestPage.tsx","./src/types/index.ts","./src/utils/extractPdfText.ts"],"version":"5.9.3"}
